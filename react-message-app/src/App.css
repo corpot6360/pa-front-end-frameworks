@@ -1,0 +1,30 @@
+#root {
+  max-width: 420px;
+  margin: 3rem auto;
+  font-family: Arial, sans-serif;
+}
+
+.message-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input {
+  padding: 0.5rem;
+}
+
+button {
+  width: fit-content;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+p {
+  margin-top: 0.5rem;
+  font-size: 1.1rem;
+}

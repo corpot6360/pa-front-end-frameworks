@@ -1,0 +1,13 @@
+<main class="message-container">
+  <label for="messageInput">Message to Display</label>
+  <input
+    id="messageInput"
+    type="text"
+    [(ngModel)]="messageInput"
+    placeholder="Enter a message"
+  />
+
+  <button type="button" (click)="displayMessage()">Display Message</button>
+
+  <p>{{ displayedMessage }}</p>
+</main>
